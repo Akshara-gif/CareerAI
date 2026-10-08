@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Career Assessment - CareerAI</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+
+        <div class="logo">CareerAI</div>
+
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="index.html#about">About</a>
+            <a href="index.html#how-it-works">How It Works</a>
+        </nav>
+
+    </header>
+
+
+    <section class="assessment">
+
+        <div class="assessment-header">
+
+            <p class="welcome">CAREER ASSESSMENT</p>
+
+            <h1>Tell Us About Yourself</h1>
+
+            <p>
+                Answer a few questions so CareerAI can
+                suggest career paths that match you.
+            </p>
+
+        </div>
+
+
+        <form>
+
+            <!-- Education -->
+
+            <label for="education">Education</label>
+
+            <select id="education" required>
+
+                <option value="">Select your education</option>
+
+                <option>B.Tech / B.E</option>
+                <option>BCA</option>
+                <option>B.Sc</option>
+                <option>M.Tech / M.E</option>
+                <option>MCA</option>
+                <option>M.Sc</option>
+                <option>Diploma</option>
+                <option>Other</option>
+
+            </select>
+
+
+            <!-- Skills -->
+
+            <label for="skills">Your Skills</label>
+
+            <input
+                type="text"
+                id="skills" required
+                placeholder="Example: Python, HTML, SQL"
+            >
+
+
+            <!-- Interests -->
+
+            <label for="interests">Your Interests</label>
+
+            <input
+                type="text"
+                id="interests" required
+                placeholder="Example: AI, Web Development, Data"
+            >
+
+
+            <!-- Experience -->
+
+            <label for="experience">Experience Level</label>
+
+            <select id="experience" required>
+
+                <option value="">Select experience</option>
+
+                <option>Fresher</option>
+                <option>Less than 1 year</option>
+                <option>1 - 3 years</option>
+                <option>3+ years</option>
+
+            </select>
+
+
+            <!-- Location -->
+
+            <label for="location">Preferred Location</label>
+
+            <input
+                type="text"
+                id="location" required
+                placeholder="Example: Bangalore, Kochi, Remote"
+            >
+
+
+            <!-- Career Interest -->
+
+            <label for="career">Career Interest</label>
+
+            <select id="career" required>
+
+                <option value="">Select your interest</option>
+
+                <option>Software Development</option>
+                <option>Data Science</option>
+                <option>Artificial Intelligence</option>
+                <option>Web Development</option>
+                <option>Cyber Security</option>
+                <option>Cloud Computing</option>
+                <option>UI/UX Design</option>
+                <option>Not Sure</option>
+
+            </select>
+
+
+            <button type="submit" class="start-button">
+                Find My Career →
+            </button>
+
+        </form>
+
+    </section>
+    <script src="script.js"></script>
+
+</body>
+
+</html>

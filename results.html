@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Career Results - CareerAI</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header>
+        <div class="logo">CareerAI</div>
+
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="assessment.html">Assessment</a>
+        </nav>
+    </header>
+
+
+    <!-- Results Section -->
+    <section class="results">
+
+        <!-- Heading -->
+        <div class="results-header">
+
+            <p class="welcome">YOUR CAREER RESULTS</p>
+
+            <h1>Here Is Your Career Path</h1>
+
+            <p>
+                Based on the information you provided,
+                CareerAI has identified a career that may suit you.
+            </p>
+
+        </div>
+
+
+        <!-- Recommended Career -->
+        <div class="career-result">
+
+            <div class="result-icon">🤖</div>
+
+            <div>
+
+                <p class="small-title">RECOMMENDED CAREER</p>
+
+                <h2 id="recommendedCareer">
+                    AI / Machine Learning Engineer
+                </h2>
+
+                <p id="careerDescription">
+                    A career recommendation based on your skills,
+                    interests and goals.
+                </p>
+
+            </div>
+
+            <!-- Match Score -->
+            <div class="match-score">
+
+                <strong id="matchScore">85%</strong>
+
+                <span>Match</span>
+
+            </div>
+
+        </div>
+            <!-- Why This Career -->
+    <div class="result-section">
+
+        <h2>Why CareerAI Recommended This</h2>
+
+        <ul id="recommendationReasons">
+        </ul>
+
+    </div>
+
+        <!-- Your Skills -->
+        <div class="result-section">
+
+            <h2>Your Skills</h2>
+
+            <div class="skills" id="userSkills">
+            </div>
+
+        </div>
+
+
+        <!-- Skills to Develop -->
+        <div class="result-section">
+
+            <h2>Skills You Should Develop</h2>
+
+            <ul id="developmentSkills">
+            </ul>
+
+        </div>
+
+
+        <!-- Career Roadmap -->
+        <div class="result-section">
+
+            <h2>Career Roadmap</h2>
+
+            <div class="roadmap" id="careerRoadmap">
+            </div>
+
+        </div>
+        <!-- Job Recommendations -->
+    <div class="result-section">
+        <h2>Recommended Job Opportunities</h2>
+
+        <div id="jobRecommendations"></div>
+            <!-- Career History -->
+        <div class="result-section">
+            <h2>My Career History</h2>
+
+        <div id="careerHistory"></div>
+        </div>
+        
+    </div>
+
+
+        <!-- Retake -->
+        <button onclick="window.location.href='assessment.html'" class="start-button">
+            Retake Assessment
+        </button>
+
+    </section>
+
+
+    <!-- JavaScript -->
+    <script src="script.js"></script>
+
+</body>
+
+</html>
