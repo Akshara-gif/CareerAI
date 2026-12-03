@@ -34,7 +34,7 @@ if (assessmentForm) {
         try {
 
             const response = await fetch(
-                "https://careerai-1-0tjg.onrender.com/api/recommend",
+              "https://careerai-1-0tjg.onrender.com/api/recommend",
                 {
                     method: "POST",
 
